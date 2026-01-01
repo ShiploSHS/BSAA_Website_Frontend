@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSAA | News & Events Details</title>
+
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/bootstrap-5.1.3/css/bootstrap.min.css">
+
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="assets/css/newsEventDetails.css">
+</head>
+
+<body>
+
+
+    <!-- Navbar -->
+    <div class="navbar-wrapper" style="background-image: url('assets/images/pageTitleBg/blogDetails.png')">
+        <div class="imageGradiant">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <div class="container">
+                    <button class="hamburgerBtn" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#sideCanvas"><img src="assets/images/Icons and Logos/Ham (1).svg"
+                            alt=""></button>
+                    <a class="navbar-brand" href="/"><img src="assets/images/Icons and Logos/logo.svg" alt=""></a>
+                    <div class="desktopNav m-auto">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="aboutUs.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="members.html">Our Members</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="javascript:void(0)" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Shipping Data
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="berthingReport.html">Berthing Report</a></li>
+                                    <li><a class="dropdown-item" href="shippingStat.html">Shipping Statistics</a>
+                                    </li>
+                                    <li><a class="dropdown-item" href="tariffRates.html">Tariff Rates</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="circulars.html">Circulars</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="newsEvents.html">News & Events</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="trainingDev.html">Training & Development</a>
+                            </li>
+
+
+                        </ul>
+
+                    </div>
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <!-- <li class="nav-item">
+                            <a class="nav-link nav-btn" href="javascript:void(0)" data-bs-toggle="modal"
+                                data-bs-target="#loginModal">Log In
+                                <svg width="16" height="17" viewBox="0 0 16 17" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M7.99935 3.16658L7.05935 4.10658L10.7794 7.83325L2.66602 7.83325L2.66602 9.16658L10.7794 9.16658L7.05268 12.8866L7.99935 13.8333L13.3327 8.49992L7.99935 3.16658Z"
+                                        fill="#BBC9ED" />
+                                </svg>
+
+                            </a>
+                        </li> -->
+                        <li class="nav-item navUserItem">
+                            <a class="nav-link navUser " href="javascript:void(0)" role="button">
+                                <img src="assets/images/userImg.png" alt="">
+                            </a>
+                            <ul class="userDropdown d-none">
+                                <li class="dropdown-item"><a href="profile.html">My Profile</a></li>
+                                <li class="dropdown-item"><a href="javascript:void(0)">Logout</a></li>
+                            </ul>
+
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="sideCanvas">
+        <div class="offcanvas-header">
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="sideMenu">
+                <li><a href="aboutUs.html">About Us</a></li>
+                <li><a href="members.html">Our Members</a></li>
+                <li>
+                    <a class="sideDropdown" href="javascript:void(0)">Shipping Data</a>
+                    <ul class="dropdownMenu d-none">
+                        <li><a href="berthingReport.html">Berthing Report</a></li>
+                        <li><a href="shippingStat.html">Shipping Statistics</a></li>
+                        <li><a href="tariffRates.html">Tariff Rates</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="circulars.html">Circulars</a></li>
+                <li><a href="newsEvents.html">News & Events</a></li>
+                <li><a href="trainingDev.html">Training & Development</a></li>
+
+
+                <li>
+                    <a class="nav-btn text-center" href="javascript:void(0)" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">Log In
+                        <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M7.99935 3.16658L7.05935 4.10658L10.7794 7.83325L2.66602 7.83325L2.66602 9.16658L10.7794 9.16658L7.05268 12.8866L7.99935 13.8333L13.3327 8.49992L7.99935 3.16658Z"
+                                fill="#BBC9ED" />
+                        </svg>
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+
+
+
+    <!-- News Details -->
+    <section class="newsDetailsContainer">
+        <div class="row">
+            <div class="col-12">
+                <h6>20 October, 2021</h6>
+                <h1>Call for action against Gulf of Guinea piracy gains support in Asia</h1>
+                <p>The NextGEN (where "GEN" stands for "Green and Efficient Navigation") portal, an online collaborative
+                    global ecosystem of maritime transport decarbonisation initiatives, has been launched by the
+                    International Maritime Organization (IMO) and the Maritime and Port Authority of Singapore (MPA)
+                    today. NextGEN - at https://nextgen.imo.org - aims to encourage information-sharing, create critical
+                    networks and opportunities for collaboration, and facilitate capacity-building. By showcasing the
+                    universe of maritime decarbonisation projects on a single platform, the NextGEN portal will serve as
+                    a focal point and reference tool for both public and private stakeholders.
+
+                    The NextGEN portal was launched on 27 September during the IMO-United Nations Environment Programme
+                    (UNEP)-Norway Zero-and Low-Emission Innovation Forum. The three-day online global platform is aimed
+                    at championing innovation to accelerate the maritime sector's transition to a zero or low-emission
+                    future.
+
+                    In 2018, the IMO adopted the Initial IMO Greenhouse (GHG) Strategy, which seeks to reduce GHG
+                    emissions from international shipping by at least 50% by 2050 compared to 2008. Recognising that the
+                    industry faces challenges reaching the ambitious decarbonisation targets with the current levels of
+                    technological development in low and zero-carbon fuels, NextGEN was conceptualised as an initiative
+                    to support the maritime sector's push towards the "next generation" of low and zero-carbon fuels and
+                    technologies to meet the goals of the Initial Strategy.
+
+                    To date, the NextGEN portal encompasses over 140 projects spanning over 500 partners, 13 fuel types,
+                    and a diversity of regions including Africa, Asia, the Caribbean, Latin America, the Middle East and
+                    the Pacific Islands. In particular, NextGEN spotlights global collaborative projects led by IMO and
+                    the Maritime Technology Cooperation Centres, which support maritime decarbonisation in Small Island
+                    Developing States and Least Developed Countries through technical assistance, technology transfer
+                    and capacity-building.
+
+                    In addition, NextGEN is bringing stakeholders together to identify the gaps and opportunities for
+                    decarbonisation in the international shipping community. For example, Singapore and IMO had
+                    co-organised the NextGEN Inaugural Meeting during the Singapore Maritime Week 2021, which was
+                    attended by over seventy representatives from governments, industry, International Organisations and
+                    academia.
+
+                    Ms Quah Ley Hoon, Chief Executive, MPA, said, "No one can tackle decarbonisation alone. It needs to
+                    be a global collective effort whereby we need to work together, across borders and sectors, to build
+                    capacity, share best practices and ensure a level playing field for all. By bringing ideas and
+                    stakeholders together, NextGEN builds on the key principle of inclusivity."
+
+                    Mr Kitack Lim, Secretary-General, IMO, said, “The single biggest challenge we face is the battle
+                    against global warming and climate change. We need more collaborative action to speed up research
+                    into emission-cutting technology in the maritime sector and into zero- and low-carbon marine fuels.
+                    Above all, we need to make sure we leave no one behind.”</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Related News -->
+    <section class="container">
+        <div class="row">
+            <div class="col-12">
+                <h1 class="relTitle">Related News</h1>
+            </div>
+        </div>
+
+        <div class="row relatedNewsBx">
+            <div class="col-md-6">
+                <a href="newsEventDetails.html">
+                    <div class="relNewsCard">
+                        <div>
+                            <h6>20 October, 2021</h6>
+                            <img src="assets/images/Page3/post1.png" alt="">
+                        </div>
+                        <div>
+                            <h6>20 October, 2021</h6>
+                            <h1>How digital standards transform customer experience</h1>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-6">
+                <a href="newsEventDetails.html">
+                    <div class="relNewsCard">
+                        <div>
+                            <h6>20 October, 2021</h6>
+                            <img src="assets/images/Page3/post2.png" alt="">
+                        </div>
+                        <div>
+                            <h6>20 October, 2021</h6>
+                            <h1>How digital standards transform customer experience</h1>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-6">
+                <a href="newsEventDetails.html">
+                    <div class="relNewsCard">
+                        <div>
+                            <h6>20 October, 2021</h6>
+                            <img src="assets/images/Page3/post1.png" alt="">
+                        </div>
+                        <div>
+                            <h6>20 October, 2021</h6>
+                            <h1>How digital standards transform customer experience</h1>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-md-6">
+                <a href="newsEventDetails.html">
+                    <div class="relNewsCard">
+                        <div>
+                            <h6>20 October, 2021</h6>
+                            <img src="assets/images/Page3/post2.png" alt="">
+                        </div>
+                        <div>
+                            <h6>20 October, 2021</h6>
+                            <h1>How digital standards transform customer experience</h1>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Become a Member -->
+    <section class="becomeMember">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="becomeMemberBx">
+                        <h1>Become a Proud Member Of Bangladesh Shipping Agents’ Association</h1>
+                        <p>The main objective of this Association is to promote and protect the interest of the members
+                            in
+                            conformity with the policy of the Government.</p>
+                        <button class="btn btn-brand">Become A Member
+                            <svg width="12" height="11" viewBox="0 0 12 11" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M6.00008 0.166646L5.06008 1.10665L8.78008 4.83331L0.666748 4.83331L0.666748 6.16665L8.78008 6.16665L5.05342 9.88665L6.00008 10.8333L11.3334 5.49998L6.00008 0.166646Z"
+                                    fill="#061425" />
+                            </svg>
+
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="row footer-content">
+                <div class="col-lg-2">
+                    <div class="footerLogo">
+                        <div> <img src="assets/images/Icons and Logos/logo.svg" alt="">
+                        </div>
+                        <ul>
+                            <li><a href="#"><img src="assets/images/002-facebook.svg" alt=""></a></li>
+                            <li><a href="#"><img src="assets/images/001-instagram.svg" alt=""></a></li>
+                            <li><a href="#"><img src="assets/images/003-twitter.svg" alt=""></a></li>
+                        </ul>
+                    </div>
+                    <div class="footerNavLink">
+                        <ul>
+                            <li><a href="aboutUs.html">About Us</a></li>
+                            <li><a href="members.html">Our members</a></li>
+                            <li><a href="berthingReport.html">Berthing Report</a></li>
+                            <li><a href="shippingStat.html">Shipping Statistics</a></li>
+                            <li><a href="tariffRates.html">Tariff Rates</a></li>
+                            <li><a href="circulars.html">Circulars</a></li>
+                            <li><a href="newsEvents.html">News & Events</a></li>
+                            <li><a href="trainingDev.html">Training & Development</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="footer-address">
+                        <h6>Chattogram</h6>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/map-marker-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                Chamber House (2nd floor),
+                                38 Agrabad C/A, Chattogram-4100, Bangladesh
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/phone-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                031-723393
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/envelope-open-text-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                bsaa@bbts.net
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-address">
+                        <h6>Khulna</h6>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/map-marker-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                Ansari Complex (2nd Floor)
+                                160, Sher-e-Bangla Road, Khulna, Bangladesh
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/phone-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                041-720886
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/envelope-open-text-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                bsaa.khulna@gmail.com
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <form action="#">
+                        <div class="contactFrom">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h3>Get In Touch</h3>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="name" placeholder="Your Name">
+                                        <label for="name">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="email" placeholder="Your Email">
+                                        <label for="email">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="Subject" placeholder="Subject">
+                                        <label for="Subject">Subject</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control" placeholder="message" id="message"
+                                            style="height: 100px"></textarea>
+                                        <label for="message">Your Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center text-lg-end">
+                                    <button class="btn btn-brand">Send Message <svg width="12" height="11"
+                                            viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M6.00002 0.166585L5.06002 1.10658L8.78002 4.83325L0.666687 4.83325L0.666687 6.16658L8.78002 6.16658L5.05335 9.88659L6.00002 10.8333L11.3334 5.49992L6.00002 0.166585Z"
+                                                fill="#061425" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 copyright">
+                    <h6>© Copyright 2020 - 2021 <span></span> All rights reserved by Antopolis</h6>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Jquery -->
+    <script src="assets/jquery/jquery-3.6.0.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="assets/bootstrap-5.1.3/js/bootstrap.bundle.js"></script>
+
+    <!-- Custom Js -->
+    <script src="assets/js/style.js"></script>
+
+</body>
+
+</html>

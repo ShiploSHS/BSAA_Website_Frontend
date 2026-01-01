@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSAA | Berthing Reports</title>
+
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/bootstrap-5.1.3/css/bootstrap.min.css">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="assets/css/berthingReport.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar-wrapper" style="background-image: url('assets/images/pageTitleBg/barthingReport.png');">
+        <div class="imageGradiant">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <div class="container">
+                    <button class="hamburgerBtn" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#sideCanvas"><img src="assets/images/Icons and Logos/Ham (1).svg"
+                            alt=""></button>
+                    <a class="navbar-brand" href="/"><img src="assets/images/Icons and Logos/logo.svg" alt=""></a>
+                    <div class="desktopNav m-auto">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="aboutUs.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="members.html">Our Members</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="javascript:void(0)" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Shipping Data
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="berthingReport.html">Berthing Report</a></li>
+                                    <li><a class="dropdown-item" href="shippingStat.html">Shipping Statistics</a>
+                                    </li>
+                                    <li><a class="dropdown-item" href="tariffRates.html">Tariff Rates</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="circulars.html">Circulars</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="newsEvents.html">News & Events</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="trainingDev.html">Training & Development</a>
+                            </li>
+
+
+                        </ul>
+
+                    </div>
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <!-- <li class="nav-item">
+                            <a class="nav-link nav-btn" href="javascript:void(0)" data-bs-toggle="modal"
+                                data-bs-target="#loginModal">Log In
+                                <svg width="16" height="17" viewBox="0 0 16 17" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M7.99935 3.16658L7.05935 4.10658L10.7794 7.83325L2.66602 7.83325L2.66602 9.16658L10.7794 9.16658L7.05268 12.8866L7.99935 13.8333L13.3327 8.49992L7.99935 3.16658Z"
+                                        fill="#BBC9ED" />
+                                </svg>
+
+                            </a>
+                        </li> -->
+                        <li class="nav-item navUserItem">
+                            <a class="nav-link navUser " href="javascript:void(0)" role="button">
+                                <img src="assets/images/userImg.png" alt="">
+                            </a>
+                            <ul class="userDropdown d-none">
+                                <li class="dropdown-item"><a href="profile.html">My Profile</a></li>
+                                <li class="dropdown-item"><a href="javascript:void(0)">Logout</a></li>
+                            </ul>
+
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h1 class="pageTitle">Berthing Reports</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="sideCanvas">
+        <div class="offcanvas-header">
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="sideMenu">
+                <li><a href="aboutUs.html">About Us</a></li>
+                <li><a href="members.html">Our Members</a></li>
+                <li>
+                    <a class="sideDropdown" href="javascript:void(0)">Shipping Data</a>
+                    <ul class="dropdownMenu d-none">
+                        <li><a href="berthingReport.html">Berthing Report</a></li>
+                        <li><a href="shippingStat.html">Shipping Statistics</a></li>
+                        <li><a href="tariffRates.html">Tariff Rates</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="circulars.html">Circulars</a></li>
+                <li><a href="newsEvents.html">News & Events</a></li>
+                <li><a href="trainingDev.html">Training & Development</a></li>
+
+
+                <li>
+                    <a class="nav-btn text-center" href="javascript:void(0)" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">Log In
+                        <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M7.99935 3.16658L7.05935 4.10658L10.7794 7.83325L2.66602 7.83325L2.66602 9.16658L10.7794 9.16658L7.05268 12.8866L7.99935 13.8333L13.3327 8.49992L7.99935 3.16658Z"
+                                fill="#BBC9ED" />
+                        </svg>
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+
+
+
+    <!-- Berthing Report -->
+    <section class="container berthingSec">
+        <div class="row align-items-center">
+            <div class="col-8">
+                <h3>Berthing Schedule</h3>
+            </div>
+            <div class="col-4 text-end">
+                <button class="btn"><img src="assets/images/Icons and Logos/u_print.svg" alt=""> Print</button>
+            </div>
+        </div>
+
+
+        <!-- Desktop Berthing Report -->
+        <div class="row">
+            <div class="col-12 desktopTable">
+                <div class="table-responsive">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>No.</th>
+                                <th>Title</th>
+                                <th>Date</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>01</td>
+                                <td>Berthing Report 1</td>
+                                <td>20 October, 2021</td>
+                                <td>
+                                    <button class="btn">
+
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M17.5 12.5V15.8333C17.5 16.2754 17.3244 16.6993 17.0118 17.0118C16.6993 17.3244 16.2754 17.5 15.8333 17.5H4.16667C3.72464 17.5 3.30072 17.3244 2.98816 17.0118C2.67559 16.6993 2.5 16.2754 2.5 15.8333V12.5"
+                                                stroke="#BBC9ED" stroke-width="2" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                            <path d="M5.83301 8.33325L9.99967 12.4999L14.1663 8.33325" stroke="#BBC9ED"
+                                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M10 12.5V2.5" stroke="#BBC9ED" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+
+                                        Download</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>02</td>
+                                <td>Berthing Report 1</td>
+                                <td>20 October, 2021</td>
+                                <td>
+                                    <button class="btn">
+
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M17.5 12.5V15.8333C17.5 16.2754 17.3244 16.6993 17.0118 17.0118C16.6993 17.3244 16.2754 17.5 15.8333 17.5H4.16667C3.72464 17.5 3.30072 17.3244 2.98816 17.0118C2.67559 16.6993 2.5 16.2754 2.5 15.8333V12.5"
+                                                stroke="#BBC9ED" stroke-width="2" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                            <path d="M5.83301 8.33325L9.99967 12.4999L14.1663 8.33325" stroke="#BBC9ED"
+                                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M10 12.5V2.5" stroke="#BBC9ED" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+
+                                        Download</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>03</td>
+                                <td>Berthing Report 1</td>
+                                <td>20 October, 2021</td>
+                                <td>
+                                    <button class="btn">
+
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M17.5 12.5V15.8333C17.5 16.2754 17.3244 16.6993 17.0118 17.0118C16.6993 17.3244 16.2754 17.5 15.8333 17.5H4.16667C3.72464 17.5 3.30072 17.3244 2.98816 17.0118C2.67559 16.6993 2.5 16.2754 2.5 15.8333V12.5"
+                                                stroke="#BBC9ED" stroke-width="2" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                            <path d="M5.83301 8.33325L9.99967 12.4999L14.1663 8.33325" stroke="#BBC9ED"
+                                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M10 12.5V2.5" stroke="#BBC9ED" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+
+                                        Download</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>04</td>
+                                <td>Berthing Report 1</td>
+                                <td>20 October, 2021</td>
+                                <td>
+                                    <button class="btn">
+
+                                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M17.5 12.5V15.8333C17.5 16.2754 17.3244 16.6993 17.0118 17.0118C16.6993 17.3244 16.2754 17.5 15.8333 17.5H4.16667C3.72464 17.5 3.30072 17.3244 2.98816 17.0118C2.67559 16.6993 2.5 16.2754 2.5 15.8333V12.5"
+                                                stroke="#BBC9ED" stroke-width="2" stroke-linecap="round"
+                                                stroke-linejoin="round" />
+                                            <path d="M5.83301 8.33325L9.99967 12.4999L14.1663 8.33325" stroke="#BBC9ED"
+                                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                                            <path d="M10 12.5V2.5" stroke="#BBC9ED" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round" />
+                                        </svg>
+
+                                        Download</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Mobile Berthing Report -->
+
+        <div class="row">
+            <div class="col-12 mobileBerthRep">
+                <div class="berthingRepCard">
+                    <div class="d-flex">
+                        <h6 class="sn">1</h6>
+
+                        <div>
+                            <h4>Berthing Report 1</h4>
+                            <h5>20 October, 2021</h5>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button class=""><img src="assets/images/fi_download.svg" alt="">
+                        </button>
+                    </div>
+                </div>
+                <div class="berthingRepCard">
+                    <div class="d-flex">
+                        <h6 class="sn">2</h6>
+
+                        <div>
+                            <h4>Berthing Report 1</h4>
+                            <h5>20 October, 2021</h5>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button class=""><img src="assets/images/fi_download.svg" alt="">
+                        </button>
+                    </div>
+                </div>
+                <div class="berthingRepCard">
+                    <div class="d-flex">
+                        <h6 class="sn">3</h6>
+
+                        <div>
+                            <h4>Berthing Report 1</h4>
+                            <h5>20 October, 2021</h5>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button class=""><img src="assets/images/fi_download.svg" alt="">
+                        </button>
+                    </div>
+                </div>
+                <div class="berthingRepCard">
+                    <div class="d-flex">
+                        <h6 class="sn">4</h6>
+
+                        <div>
+                            <h4>Berthing Report 1</h4>
+                            <h5>20 October, 2021</h5>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button class=""><img src="assets/images/fi_download.svg" alt="">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="row footer-content">
+                <div class="col-lg-2">
+                    <div class="footerLogo">
+                        <div> <img src="assets/images/Icons and Logos/logo.svg" alt="">
+                        </div>
+                        <ul>
+                            <li><a href="#"><img src="assets/images/002-facebook.svg" alt=""></a></li>
+                            <li><a href="#"><img src="assets/images/001-instagram.svg" alt=""></a></li>
+                            <li><a href="#"><img src="assets/images/003-twitter.svg" alt=""></a></li>
+                        </ul>
+                    </div>
+                    <div class="footerNavLink">
+                        <ul>
+                            <li><a href="aboutUs.html">About Us</a></li>
+                            <li><a href="members.html">Our members</a></li>
+                            <li><a href="berthingReport.html">Berthing Report</a></li>
+                            <li><a href="shippingStat.html">Shipping Statistics</a></li>
+                            <li><a href="tariffRates.html">Tariff Rates</a></li>
+                            <li><a href="circulars.html">Circulars</a></li>
+                            <li><a href="newsEvents.html">News & Events</a></li>
+                            <li><a href="trainingDev.html">Training & Development</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="footer-address">
+                        <h6>Chattogram</h6>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/map-marker-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                Chamber House (2nd floor),
+                                38 Agrabad C/A, Chattogram-4100, Bangladesh
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/phone-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                031-723393
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/envelope-open-text-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                bsaa@bbts.net
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-address">
+                        <h6>Khulna</h6>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/map-marker-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                Ansari Complex (2nd Floor)
+                                160, Sher-e-Bangla Road, Khulna, Bangladesh
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/phone-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                041-720886
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/envelope-open-text-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                bsaa.khulna@gmail.com
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <form action="#">
+                        <div class="contactFrom">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h3>Get In Touch</h3>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="name" placeholder="Your Name">
+                                        <label for="name">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="email" placeholder="Your Email">
+                                        <label for="email">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="Subject" placeholder="Subject">
+                                        <label for="Subject">Subject</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control" placeholder="message" id="message"
+                                            style="height: 100px"></textarea>
+                                        <label for="message">Your Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center text-lg-end">
+                                    <button class="btn btn-brand">Send Message <svg width="12" height="11"
+                                            viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M6.00002 0.166585L5.06002 1.10658L8.78002 4.83325L0.666687 4.83325L0.666687 6.16658L8.78002 6.16658L5.05335 9.88659L6.00002 10.8333L11.3334 5.49992L6.00002 0.166585Z"
+                                                fill="#061425" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 copyright">
+                    <h6>© Copyright 2020 - 2021 <span></span> All rights reserved by Antopolis</h6>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Jquery -->
+    <script src="assets/jquery/jquery-3.6.0.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="assets/bootstrap-5.1.3/js/bootstrap.bundle.js"></script>
+
+    <!-- Custom Js -->
+    <script src="assets/js/style.js"></script>
+
+</body>
+
+</html>

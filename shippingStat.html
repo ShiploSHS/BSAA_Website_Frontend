@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BSAA | Shipping Statistics</title>
+
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/bootstrap-5.1.3/css/bootstrap.min.css">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="assets/css/shippingStat.css">
+</head>
+
+<body>
+
+
+    <!-- Navbar -->
+    <div class="navbar-wrapper" style="background-image: url('assets/images/shipping/heroImg.png');">
+        <div class="imageGradiant">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <div class="container">
+                    <button class="hamburgerBtn" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#sideCanvas"><img src="assets/images/Icons and Logos/Ham (1).svg"
+                            alt=""></button>
+                    <a class="navbar-brand" href="/"><img src="assets/images/Icons and Logos/logo.svg" alt=""></a>
+                    <div class="desktopNav m-auto">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link" href="aboutUs.html">About Us</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="members.html">Our Members</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="javascript:void(0)" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Shipping Data
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="berthingReport.html">Berthing Report</a></li>
+                                    <li><a class="dropdown-item" href="shippingStat.html">Shipping Statistics</a>
+                                    </li>
+                                    <li><a class="dropdown-item" href="tariffRates.html">Tariff Rates</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="circulars.html">Circulars</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="newsEvents.html">News & Events</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="trainingDev.html">Training & Development</a>
+                            </li>
+
+
+                        </ul>
+
+                    </div>
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <!-- <li class="nav-item">
+                            <a class="nav-link nav-btn" href="javascript:void(0)" data-bs-toggle="modal"
+                                data-bs-target="#loginModal">Log In
+                                <svg width="16" height="17" viewBox="0 0 16 17" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M7.99935 3.16658L7.05935 4.10658L10.7794 7.83325L2.66602 7.83325L2.66602 9.16658L10.7794 9.16658L7.05268 12.8866L7.99935 13.8333L13.3327 8.49992L7.99935 3.16658Z"
+                                        fill="#BBC9ED" />
+                                </svg>
+
+                            </a>
+                        </li> -->
+                        <li class="nav-item navUserItem">
+                            <a class="nav-link navUser " href="javascript:void(0)" role="button">
+                                <img src="assets/images/userImg.png" alt="">
+                            </a>
+                            <ul class="userDropdown d-none">
+                                <li class="dropdown-item"><a href="profile.html">My Profile</a></li>
+                                <li class="dropdown-item"><a href="javascript:void(0)">Logout</a></li>
+                            </ul>
+
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <h1 class="pageTitle">Shipping Statistics</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="sideCanvas">
+        <div class="offcanvas-header">
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="sideMenu">
+                <li><a href="aboutUs.html">About Us</a></li>
+                <li><a href="members.html">Our Members</a></li>
+                <li>
+                    <a class="sideDropdown" href="javascript:void(0)">Shipping Data</a>
+                    <ul class="dropdownMenu d-none">
+                        <li><a href="berthingReport.html">Berthing Report</a></li>
+                        <li><a href="shippingStat.html">Shipping Statistics</a></li>
+                        <li><a href="tariffRates.html">Tariff Rates</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="circulars.html">Circulars</a></li>
+                <li><a href="newsEvents.html">News & Events</a></li>
+                <li><a href="trainingDev.html">Training & Development</a></li>
+
+
+                <li>
+                    <a class="nav-btn text-center" href="javascript:void(0)" data-bs-toggle="modal"
+                        data-bs-target="#loginModal">Log In
+                        <svg width="16" height="17" viewBox="0 0 16 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M7.99935 3.16658L7.05935 4.10658L10.7794 7.83325L2.66602 7.83325L2.66602 9.16658L10.7794 9.16658L7.05268 12.8866L7.99935 13.8333L13.3327 8.49992L7.99935 3.16658Z"
+                                fill="#BBC9ED" />
+                        </svg>
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+    </div>
+
+
+    <section class="container shipStat">
+        <div class="row align-items-end">
+            <div class="col-lg-4 ">
+                <div class="shipStatImg">
+                    <img class="w-100" src="assets/images/shipping/image.jpg" alt="">
+                </div>
+            </div>
+            <div class="col-lg-8">
+                <div class="shipStatDetails">
+                    <img src="assets/images/shipping/logo.svg" alt="">
+                    <h1>General Shipping Statistics No. 24</h1>
+                    <h6><span>Published by: <br></span>
+                        Department of Shipping, Ministry of Shipping, Govt, of the People Republic of Bangladesh</h6>
+
+                    <p>
+                        This is a specialized publication in Bangladesh which includes shipping related statistics. To
+                        take proper decisions the use of correct data & information is essential. The information in
+                        this publication will be helpful for the decision makers in the shipping sector. This
+                        publication is composed in a processed form so as to be more useful and presenetable to all.
+                    </p>
+
+                    <h6><span>Published in:</span> April, 2021</h6>
+
+                    <div class="text-center text-md-start">
+                        <button class="btn btn-brand">Download PDF <svg width="16" height="17" viewBox="0 0 16 17"
+                                fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12.6673 6.5H10.0007V2.5H6.00065V6.5H3.33398L8.00065 11.1667L12.6673 6.5ZM3.33398 12.5V13.8333H12.6673V12.5H3.33398Z"
+                                    fill="#061425" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="row footer-content">
+                <div class="col-lg-2">
+                    <div class="footerLogo">
+                        <div> <img src="assets/images/Icons and Logos/logo.svg" alt="">
+                        </div>
+                        <ul>
+                            <li><a href="#"><img src="assets/images/002-facebook.svg" alt=""></a></li>
+                            <li><a href="#"><img src="assets/images/001-instagram.svg" alt=""></a></li>
+                            <li><a href="#"><img src="assets/images/003-twitter.svg" alt=""></a></li>
+                        </ul>
+                    </div>
+                    <div class="footerNavLink">
+                        <ul>
+                            <li><a href="aboutUs.html">About Us</a></li>
+                            <li><a href="members.html">Our members</a></li>
+                            <li><a href="berthingReport.html">Berthing Report</a></li>
+                            <li><a href="shippingStat.html">Shipping Statistics</a></li>
+                            <li><a href="tariffRates.html">Tariff Rates</a></li>
+                            <li><a href="circulars.html">Circulars</a></li>
+                            <li><a href="newsEvents.html">News & Events</a></li>
+                            <li><a href="trainingDev.html">Training & Development</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3">
+                    <div class="footer-address">
+                        <h6>Chattogram</h6>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/map-marker-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                Chamber House (2nd floor),
+                                38 Agrabad C/A, Chattogram-4100, Bangladesh
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/phone-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                031-723393
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/envelope-open-text-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                bsaa@bbts.net
+                            </div>
+                        </div>
+                    </div>
+                    <div class="footer-address">
+                        <h6>Khulna</h6>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/map-marker-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                Ansari Complex (2nd Floor)
+                                160, Sher-e-Bangla Road, Khulna, Bangladesh
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/phone-alt-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                041-720886
+                            </div>
+                        </div>
+                        <div class="singleAddress">
+                            <div>
+                                <img src="assets/images/envelope-open-text-solid 1.svg" alt="">
+                            </div>
+                            <div>
+                                bsaa.khulna@gmail.com
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <form action="#">
+                        <div class="contactFrom">
+                            <div class="row">
+                                <div class="col-12">
+                                    <h3>Get In Touch</h3>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="name" placeholder="Your Name">
+                                        <label for="name">Your Name</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="email" class="form-control" id="email" placeholder="Your Email">
+                                        <label for="email">Your Email</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control" id="Subject" placeholder="Subject">
+                                        <label for="Subject">Subject</label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-floating">
+                                        <textarea class="form-control" placeholder="message" id="message"
+                                            style="height: 100px"></textarea>
+                                        <label for="message">Your Message</label>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center text-lg-end">
+                                    <button class="btn btn-brand">Send Message <svg width="12" height="11"
+                                            viewBox="0 0 12 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M6.00002 0.166585L5.06002 1.10658L8.78002 4.83325L0.666687 4.83325L0.666687 6.16658L8.78002 6.16658L5.05335 9.88659L6.00002 10.8333L11.3334 5.49992L6.00002 0.166585Z"
+                                                fill="#061425" />
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12 copyright">
+                    <h6>© Copyright 2020 - 2021 <span></span> All rights reserved by Antopolis</h6>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <!-- Jquery -->
+    <script src="assets/jquery/jquery-3.6.0.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="assets/bootstrap-5.1.3/js/bootstrap.bundle.js"></script>
+
+    <!-- Custom Js -->
+    <script src="assets/js/style.js"></script>
+
+</body>
+
+</html>

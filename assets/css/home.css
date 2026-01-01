@@ -1,0 +1,496 @@
+.navbar-wrapper {
+    /* background-image     : url('../images/HeroImages/Rectangle\ 1.png'); */
+    /* background-size      : cover; */
+    /* background-position  : top right; */
+    height                  : 100vh;
+    position                : relative;
+    /* background-attachment: fixed; */
+    padding-top             : 3.5rem;
+}
+
+.paralaxHero.sticky-top {
+    z-index: 1;
+}
+
+.imageGradiant {
+    height     : 100%;
+    background : linear-gradient(0deg, rgba(17, 43, 109, 0.25), rgba(17, 43, 109, 0.25));
+    padding-top: 3.5rem;
+}
+
+.heroTitle {
+    font-weight   : bold;
+    font-size     : 5.2rem;
+    line-height   : 6.2rem;
+    letter-spacing: -0.03em;
+    color         : #E6EAF5;
+    max-width     : 63.2rem;
+}
+
+
+.hero-container {
+    position: absolute;
+    bottom  : 8.2rem;
+    left    : 0;
+    right   : 0;
+}
+
+
+.playBtn {
+    float                    : right;
+    background-color         : transparent;
+    border-radius            : 50%;
+    border                   : none;
+    /* border                : 2px solid #BBC9ED; */
+    height                   : 206px;
+    width                    : 206px;
+    position                 : relative;
+
+}
+
+.playBtn::after {
+    content      : '';
+    position     : absolute;
+    top          : 0;
+    left         : 0;
+    bottom       : 0;
+    right        : 0;
+    margin       : auto;
+    height       : 170px;
+    width        : 170px;
+    border       : 2px solid #BBC9ED;
+    border-radius: 50%;
+    animation    : playBtnAnimation 3s ease-out infinite;
+}
+
+@keyframes playBtnAnimation {
+    0% {
+        height : 50px;
+        width  : 50px;
+        opacity: 1;
+
+    }
+
+    100% {
+        height : 170px;
+        width  : 170px;
+        opacity: 0;
+
+    }
+}
+
+.playBtn img {
+    width : 19px;
+    height: 24px;
+}
+
+
+
+
+/* Ship Section */
+.shipBg {
+    background-image      : url('../images/Page1/ShipUpdate.png');
+    /* height             : 400vh; */
+    background-position   : top center;
+    background-repeat     : no-repeat;
+    background-size       : cover;
+}
+
+.shipContainer {
+    padding-left : 2.4rem;
+    padding-right: 2.4rem;
+}
+
+.shiptitle {
+    font-weight   : bold;
+    font-size     : 4.8rem;
+    line-height   : 5.6rem;
+    letter-spacing: -0.03em;
+    color         : #E6EAF5;
+    max-width     : 47.1rem;
+    margin-top    : 8rem;
+    margin-bottom : 20.2rem;
+}
+
+.shipInfo img {
+    display: block;
+    height : 4rem;
+    width  : 4rem;
+}
+
+.shipInfo .iconBx {
+    position: relative;
+}
+
+.shipInfo .iconBx::after {
+    content         : '';
+    position        : absolute;
+    bottom          : -2.1rem;
+    left            : 0;
+    right           : 0;
+    height          : 2px;
+    max-width       : 20%;
+    background-color: #BBC9ED;
+
+}
+
+.shipInfo .iconBx::before {
+    content         : '';
+    position        : absolute;
+    bottom          : -2.1rem;
+    left            : 0;
+    right           : 0;
+    height          : 2px;
+    max-width       : 100%;
+    background-color: #6F81AE;
+}
+
+.shipInfo .descBx {
+    max-width    : 45.5rem;
+    margin-top   : 5.5rem;
+    margin-bottom: 25.2rem;
+}
+
+.shipInfo .descBx p {
+    font-weight: normal;
+    font-size  : 1.7rem;
+    line-height: 3rem;
+    color      : #E6EAF5;
+}
+
+
+
+
+
+/* History section */
+.historyBsaa {
+    background    : rgba(6, 20, 37, 1);
+    padding-top   : 18rem;
+    padding-bottom: 18rem;
+    margin-top    : -2px;
+
+}
+
+.historyContent h3 {
+    font-weight   : bold;
+    font-size     : 4.8rem;
+    line-height   : 5.6rem;
+    letter-spacing: -0.03em;
+    color         : #E6EAF5;
+    margin-bottom : 2rem;
+
+}
+
+.historyContent p {
+    font-weight  : normal;
+    font-size    : 1.7rem;
+    line-height  : 3rem;
+    color        : #E6EAF5;
+    max-width    : 57.7rem;
+    margin-bottom: 4.8rem;
+}
+
+
+.btn {
+    font-weight  : 500;
+    font-size    : 1.6rem;
+    line-height  : 1.9rem;
+    border-radius: 0;
+    padding      : 2rem 2.4rem;
+}
+
+.historyImg img {
+    max-width: 762px;
+    width    : 100%;
+}
+
+
+.historyMobileImg {
+    display: none;
+}
+
+
+
+/* Giving Valuable Section Design */
+.valuableSection {
+    background-image   : url('../images/Page1/react5.png');
+    background-position: center right;
+    background-size    : cover;
+    padding-top        : 107px;
+    padding-bottom     : 61.7rem;
+}
+
+
+.valuableSection h3 {
+    font-weight   : bold;
+    font-size     : 4.8rem;
+    line-height   : 5.6rem;
+    letter-spacing: -0.03em;
+    color         : #E6EAF5;
+    max-width     : 62.8rem;
+    margin-bottom : 2rem;
+}
+
+.valuableSection p {
+    font-weight: normal;
+    font-size  : 1.7rem;
+    line-height: 3rem;
+    color      : #E6EAF5;
+    max-width  : 61.5rem;
+}
+
+
+
+/* News and Events */
+
+.newsEven {
+    padding-top     : 10.9rem;
+    padding-bottom  : 18rem;
+    background-color: #061425;
+}
+
+
+
+.newsTitle {
+    font-weight   : bold;
+    font-size     : 4.8rem;
+    line-height   : 5.6rem;
+    letter-spacing: -0.03em;
+    color         : #E6EAF5;
+    margin-bottom : 5.6rem;
+}
+
+.latestNews h6 {
+    font-weight   : normal;
+    font-size     : 1.6rem;
+    line-height   : 1.9rem;
+    letter-spacing: -0.02em;
+    color         : #BBC9ED;
+    margin-bottom : 1.2rem;
+    margin-top    : 2.4rem;
+}
+
+.latestNews h1 {
+    font-weight   : bold;
+    font-size     : 3.2rem;
+    line-height   : 4.2rem;
+    letter-spacing: -0.03em;
+    color         : #E6EAF5;
+    margin-bottom : 1.2rem;
+}
+
+
+.latestNews p {
+    font-weight: normal;
+    font-size  : 1.7rem;
+    line-height: 3rem;
+    color      : #E6EAF5;
+}
+
+.relatedNews {
+    margin-left  : 8%;
+    margin-bottom: 4rem;
+    display      : flex;
+}
+
+.relatedNews img {
+    max-width   : 195px;
+    margin-right: 2.2rem;
+}
+
+
+.relatedNews h6 {
+    font-weight   : normal;
+    font-size     : 1.6rem;
+    line-height   : 1.9rem;
+    letter-spacing: -0.02em;
+    color         : #BBC9ED;
+    margin-bottom : 1.2rem;
+}
+
+
+.relatedNews h1 {
+    font-weight   : bold;
+    font-size     : 2.4rem;
+    line-height   : 3.4rem;
+    letter-spacing: -0.03em;
+    color         : #E6EAF5;
+}
+
+.viewBtn svg {
+    margin-top: -3px;
+}
+
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .rightBx1 img {
+        margin-left: auto;
+    }
+
+    .rightBx1 .descBx {
+        margin-left: auto;
+        text-align : right;
+    }
+
+    .rightBx1 .iconBx::after {
+        left: 80%;
+    }
+
+
+}
+
+/* `md` applies to small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) {
+
+    .heroTitle {
+        font-size  : 32px;
+        line-height: 42px;
+    }
+
+    .playBtn {
+        float: none;
+    }
+
+    .shipInfo .iconBx::before {
+        max-width: 50%;
+    }
+
+    .shiptitle {
+        margin-bottom : 150px;
+        max-width     : 250px;
+        margin-left   : auto;
+        margin-right  : auto;
+        text-align    : center;
+        font-size     : 25px;
+        line-height   : 35px;
+        letter-spacing: -0.03em
+    }
+
+
+
+    .shipInfo .descBx {
+        font-size  : 14px;
+        line-height: 25px;
+    }
+
+
+
+    .historyContent h3 {
+        font-size     : 28px;
+        line-height   : 42px;
+        letter-spacing: -0.03em;
+    }
+
+
+    .historyContent p {
+        font-weight: normal;
+        font-size  : 14px;
+        line-height: 25px;
+    }
+
+
+
+
+    .valuableSection h3 {
+        font-size     : 28px;
+        line-height   : 38px;
+        letter-spacing: -0.03em;
+        color         : #E6EAF5;
+    }
+
+    .valuableSection p {
+        font-size  : 14px;
+        line-height: 25px;
+        color      : #FFFFFF;
+    }
+
+
+    .newsTitle {
+        font-size  : 25px;
+        line-height: 25px;
+    }
+
+    .latestNews h1 {
+        font-size  : 22px;
+        line-height: 25px;
+    }
+
+    .relatedNews h1 {
+        font-size  : 15px;
+        line-height: 17px;
+    }
+}
+
+/* `lg` applies to medium devices (tablets, less than 992px) */
+@media (max-width: 991.98px) {
+    .historyMobileImg {
+        display        : block;
+        object-fit     : cover;
+        object-position: center right;
+        height         : 251px;
+    }
+
+    .historyImg {
+        display: none;
+    }
+
+    .historyBsaa {
+        padding-top: 4.2rem;
+    }
+
+    .valuableSection {
+        background-image: none;
+        background-color: #061425;
+        padding-bottom  : 64px;
+        padding-top     : 35px;
+        margin-top      : -2px;
+    }
+
+    .newsEven {
+        padding-top: 72px;
+    }
+
+
+    .latestNews {
+        margin-bottom: 6rem;
+    }
+
+    .relatedNews {
+        margin-left: 0;
+    }
+
+    .relatedNews img {
+        max-width: 120px;
+    }
+
+}
+
+
+
+/* New CSS for home hero slider */
+.carousel-wrapper {
+    position           : absolute;
+    top                : 0;
+    left               : 0;
+    right              : 0;
+    bottom             : 0;
+    /* background-color: red; */
+}
+
+.homeContent {
+    z-index: 1;
+}
+
+.sliderPaginationContainer {
+    position: absolute;
+    right   : 12rem;
+    bottom  : 0;
+}
+
+.swiper-pagination-bullet {
+    width           : 36px;
+    height          : 5px;
+    border-radius   : 78px;
+    background-color: #FFFFFF;
+}

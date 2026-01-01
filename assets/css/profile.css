@@ -1,0 +1,189 @@
+.navbar-wrapper {
+    padding-top: 3.5rem;
+}
+
+.profileTitle {
+    font-weight   : bold;
+    font-size     : 5.2rem;
+    line-height   : 6.2rem;
+    text-align    : center;
+    letter-spacing: -0.03em;
+    color         : #E6EAF5;
+    margin-top    : 11rem;
+    margin-bottom : 6.7rem;
+}
+
+
+.profContainer {
+    max-width    : 964px;
+    margin       : auto;
+    margin-bottom: 26.3rem;
+}
+
+.profImg img {
+    width        : 19rem;
+    height       : 19rem;
+    border-radius: 50%;
+    margin-bottom: 3.1rem;
+    display      : block;
+}
+
+.profImg a {
+    font-weight   : 500;
+    font-size     : 1.8rem;
+    line-height   : 2.2rem;
+    text-align    : center;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color         : #BBC9ED;
+}
+
+.profImg a svg {
+    height : 2.4rem;
+    width  : 2.4rem;
+    padding: .3rem;
+}
+
+.profDetails {
+    margin-bottom: 4rem;
+}
+
+.profDetails h2 {
+    font-weight   : 500;
+    font-size     : 1.4rem;
+    line-height   : 1.7rem;
+    letter-spacing: 0.1em;
+    color         : #BBC9ED;
+    margin-bottom : .8rem;
+}
+
+
+.profDetails h1 {
+    font-weight: 500;
+    font-size  : 1.8rem;
+    line-height: 2.2rem;
+    color      : #FFFFFF;
+}
+
+
+
+
+/* Edit Prof CSS */
+.editProfContainer {
+    max-width    : 55.2rem;
+    margin       : auto;
+    margin-bottom: 12.8rem;
+}
+
+.imgContainer {
+    height       : 120px;
+    width        : 120px;
+    border-radius: 50%;
+    margin       : auto;
+    position     : relative;
+}
+
+.imgContainer img {
+    height         : 100%;
+    width          : 100%;
+    border-radius  : 50%;
+    object-fit     : cover;
+    object-position: center;
+}
+
+.uploadPic {
+    font-weight   : 500;
+    font-size     : 1.8rem;
+    line-height   : 4.2rem;
+    letter-spacing: 0.1em;
+    color         : #BBC9ED;
+    margin-top    : 1.6rem;
+    margin-bottom : 4.7rem;
+}
+
+.overlayUpBtn {
+    background-color: #061425;
+    border          : none;
+    position        : absolute;
+    bottom          : 10px;
+    right           : 4px;
+    border          : 2px solid #BBC9ED;
+    padding         : .5rem;
+    border-radius   : 50%;
+}
+
+.overlayUpBtn svg {
+    height: 16px;
+    width : 16px;
+}
+
+
+.visuallyHidden {
+    border  : 0;
+    clip    : rect(0 0 0 0);
+    height  : 1px;
+    margin  : -1px;
+    overflow: hidden;
+    padding : 0;
+    position: absolute;
+    width   : 1px;
+}
+
+
+
+
+/* `md` applies to small devices (landscape phones, less than 768px) */
+@media (max-width: 767.98px) {
+
+    .profileTitle {
+        margin-top    : 34px;
+        margin-bottom : 53px;
+        font-size     : 30px;
+        line-height   : 62px;
+        letter-spacing: -0.03em;
+    }
+
+
+    .profContainer {
+        padding-bottom: 150px;
+    }
+
+
+    .profImg {
+        text-align   : center;
+        margin-bottom: 78px;
+    }
+
+    .profImg img {
+        margin       : auto;
+        margin-bottom: 20px;
+        height       : 181px;
+        width        : 181px;
+    }
+
+    .profDetails {
+        margin-bottom: 37px;
+    }
+
+    .profDetails h2 {
+        font-size     : 14px;
+        line-height   : 17px;
+        letter-spacing: 0.1em;
+        margin-bottom : 5px;
+    }
+
+    .profDetails h1 {
+        font-size  : 18px;
+        line-height: 22px;
+    }
+
+
+    /* Edit Profile */
+    .uploadPic {
+        font-size     : 14px;
+        line-height   : 42px;
+        letter-spacing: 0.1em;
+        margin-top    : 16px;
+    }
+
+}
